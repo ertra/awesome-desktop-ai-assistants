@@ -192,6 +192,7 @@ Tools where AI is wired into multi-step automations across apps. Many ship cloud
 **Open source / freely modifiable**
 
 - **[Activepieces](https://www.activepieces.com)** 🔓 🌐 — Open-source workflow automation alternative to Zapier with AI step blocks.
+- **[aiFetchly](https://www.aifetchly.com)** 🔓 🍎 🪟 🐧 — Local-first desktop AI agent for business automation with browser automation and scheduled tasks.
 - **[n8n](https://n8n.io)** 🔓 🍎 🪟 🐧 🌐 — Fair-code workflow automation platform with self-hostable desktop and server install and dedicated AI Agent nodes.
 
 **Commercial**
